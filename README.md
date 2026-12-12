@@ -19,6 +19,8 @@
 
 ---
 
+##Deployed --- https://ecommerce-project-alpha-sand.vercel.app/
+
 ## ✨ Features
 
 ### 🛍️ Storefront
