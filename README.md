@@ -19,7 +19,7 @@
 
 ---
 
-##Deployed --- https://ecommerce-project-alpha-sand.vercel.app/
+## Deployed --- https://ecommerce-project-alpha-sand.vercel.app/
 
 ## ✨ Features
 
